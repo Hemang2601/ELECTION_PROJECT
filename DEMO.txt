@@ -1,0 +1,13 @@
+EXEC Election_Pkg.add_election('Gondal Municipal Election','Local',2025,TO_DATE('05-DEC-2025','DD-MON-YYYY'),TO_DATE('15-DEC-2025','DD-MON-YYYY'),'Ongoing');
+
+EXEC Election_Pkg.add_constituency('Gondal East', 'Gujarat', 'Gondal');
+EXEC Election_Pkg.add_constituency('Gondal West', 'Gujarat', 'Gondal');
+
+EXEC Election_Pkg.add_party('Gondal People Party', 'Rohit Solanki', 2018, 'Gondal', '9998887771');
+
+EXEC Election_Pkg.add_candidate('Rohit Solanki', 31, 31, 31, 45, 'M', '9877012345');
+EXEC Election_Pkg.add_candidate('Meena Trivedi', 2, 31, 31, 42, 'F', '9877012346');
+
+EXEC Election_Pkg.add_candidate('Jatin Joshi', 1, 31, 32, 50, 'M', '9877012347');
+EXEC Election_Pkg.add_candidate('Krupa Shah', 3, 31, 32, 38, 'F', '9877012348');
+
